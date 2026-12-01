@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:126E7A,100:3EC6D6&height=200&section=header&text=vulneria.&fontSize=46&fontColor=F0F6FC&fontAlignY=36&desc=Interactive%20visual%20dictionary%20of%20cybersecurity%20threats&descSize=17&descAlignY=58&descColor=F0F6FC&animation=fadeIn" width="100%" alt="vulneria.">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:126E7A,100:3EC6D6&height=200&section=header&text=vulnyria.&fontSize=46&fontColor=F0F6FC&fontAlignY=36&desc=Interactive%20visual%20dictionary%20of%20cybersecurity%20threats&descSize=17&descAlignY=58&descColor=F0F6FC&animation=fadeIn" width="100%" alt="vulnyria.">
 </p>
 
 <p align="center">
@@ -24,7 +23,7 @@
 
 | | |
 |---|---|
-| **Project** | vulneria. |
+| **Project** | vulnyria. |
 | **Started** | November 2026 |
 | **Type** | Interactive educational web application |
 | **Focus** | Cybersecurity threats and attack mechanisms |
@@ -35,11 +34,11 @@
 
 ## `$ cat about.txt`
 
-vulneria was born from a personal need. When I started studying cybersecurity, I came from a completely different professional background. I needed a tool that would help me visualize and understand the technical concepts I was learning.
+vulnyria was born from a personal need. When I started studying cybersecurity, I came from a completely different professional background. I needed a tool that would help me visualize and understand the technical concepts I was learning.
 
 I couldn't find a tool that offered the visual and interactive learning experience I was looking for, so I decided to create one myself.
 
-Building vulneria is also part of my own learning journey. Researching threats and finding ways to represent them visually helps me develop my technical knowledge.
+Building vulnyria is also part of my own learning journey. Researching threats and finding ways to represent them visually helps me develop my technical knowledge.
 
 I hope this project can help students, people changing careers and cybersecurity professionals looking for an educational resource or a quick reference.
 
@@ -59,7 +58,7 @@ My goal is to create an accessible and useful educational resource for the cyber
 
 ## `$ cat learning_method.txt`
 
-vulneria goes beyond traditional definitions. It uses interactive simulations to explain how threats work, how systems become compromised and how attacks can be prevented or detected.
+vulnyria goes beyond traditional definitions. It uses interactive simulations to explain how threats work, how systems become compromised and how attacks can be prevented or detected.
 
 ```mermaid
 flowchart LR
@@ -114,7 +113,7 @@ Interactive simulations and multilingual content are currently under development
 
 ## `$ cat security_audit.txt`
 
-Before the public release, I plan to perform a security audit of vulneria, including source code review, vulnerability assessment, hardening and penetration testing in a controlled environment.
+Before the public release, I plan to perform a security audit of vulnyria, including source code review, vulnerability assessment, hardening and penetration testing in a controlled environment.
 
 I will document the findings, security measures, corrections and test results as a separate project in my cybersecurity portfolio.
 
